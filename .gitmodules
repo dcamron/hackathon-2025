@@ -1,0 +1,3 @@
+[submodule "osdf-cookbook"]
+	path = osdf-cookbook
+	url = https://github.com/ProjectPythia/osdf-cookbook
